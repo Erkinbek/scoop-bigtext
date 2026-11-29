@@ -1,12 +1,12 @@
 {
-    "version": "0.16.0",
+    "version": "0.16.1",
     "description": "Fast text editor for huge files (1-50+ GB): opens 10 GB logs without loading them into memory.",
     "homepage": "https://erkinbek.github.io/bigtext/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Erkinbek/bigtext/releases/download/v0.16.0/bigtext-windows-x64.zip",
-            "hash": "e25b90f8269629062fa19dbf63e43d8b9d584472e3577c63d6a774000871f737"
+            "url": "https://github.com/Erkinbek/bigtext/releases/download/v0.16.1/bigtext-windows-x64.zip",
+            "hash": "e5cac915707c8996b6473b9db46eb4ae3f7a5764eb055f144ad729e79db8149c"
         }
     },
     "extract_dir": "bigtext-windows-x64",
